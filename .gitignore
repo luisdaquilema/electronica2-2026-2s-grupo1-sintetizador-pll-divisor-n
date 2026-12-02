@@ -1,20 +1,19 @@
-# Entornos virtuales y caché de Python
+# Archivos temporales de sistema y oficina
+~$*
+Thumbs.db
+Desktop.ini
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Respaldos automaticos de SketchUp
+*.skb
+
+# Entornos y caches locales si usas scripts
 __pycache__/
 *.py[cod]
-*$py.class
-venv/
 .venv/
-env/
-
-# Archivos de sistema y editores
-.DS_Store
-Thumbs.db
+venv/
 .vscode/
 .idea/
-
-# Archivos pesados de datos crudos (mantener solo gráficas finales en results/)
-*.bin
-*.raw
-*.wav
-*.iq
-*.zip
